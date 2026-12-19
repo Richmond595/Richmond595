@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi everyone, I'm Richmond595
 
-<!--
-**Richmond595/Richmond595** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer who is never far from notebooks
 
-Here are some ideas to get you started:
+> Hi everyone! Data engineer — JavaScript & Node.js — speaks Catalan 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Loves swimming and sci-fi novels
+- Always up for a good book recommendation
+- 💬 Ask me about open source
+- 🔭 Currently building a side project that keeps growing
+- 🌱 Learning Bulgarian and Russian
+- ⚡ Loves climbing
+- clean code
+- CSS
+- `TypeScript & Node.js`
+- `Swift & iOS`
+- `Python & pandas`
+- `Python & Flask`
+- `JavaScript & React`
